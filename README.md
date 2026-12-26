@@ -3,6 +3,8 @@
 This project uses machine learning to predict how three bodies move under gravity.
 Given the starting positions of the bodies and a time `t`, the models predict the `x` and `y` position of each body at that time.
 
+> **Note:** The CSV files and the other project files could not be uploaded because they are larger than GitHub's 25 MB browser upload limit. Only the code (`main.py`) and this README are included.
+
 ## Tasks and models
 
 The project has four tasks, each with its own model:
@@ -22,11 +24,8 @@ All models scale the features before fitting.
 
 ## Data (not included in this repository)
 
-The data files are too large for GitHub's 25 MB browser upload limit, so they are not included here.
-
-**Download:** [ADD YOUR LINK HERE]
-
-After downloading, arrange the files like this:
+The training and test CSV files are not in this repository because of the size limit mentioned above.
+To run the code, you need your own copy of these files, arranged like this:
 
 ```
 three-body-problem-ml/
